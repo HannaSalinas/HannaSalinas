@@ -22,8 +22,10 @@ Trabajo como freelance en Fiverr desde 2024 y estudio Ingeniería de Software y 
 | Proyecto | Qué es | Stack | Enlaces |
 |---|---|---|---|
 | **Terrall** | Mapa 3D interactivo de Colombia con datos abiertos de turismo y una API REST propia | React · Three.js · NestJS · PostgreSQL | [Repo](https://github.com/HannaSalinas/terrall) · [Demo](https://hannasalinas.github.io/terrall/) |
+| **Autos Colombia** | Sistema web para un parqueadero: entradas y salidas con asignación automática de celda, mensualidades, pagos y roles, con 917 pruebas automatizadas | FastAPI · PostgreSQL · Angular · Docker | [Repo](https://github.com/HannaSalinas/autos-colombia-ea1) |
 | **Wanderbricks Lakehouse** | Arquitectura medallón (bronce, plata, oro) con gobierno en Unity Catalog, Jobs y optimización de joins | Databricks · PySpark · Delta Lake | [Repo](https://github.com/HannaSalinas/wanderbricks-lakehouse-databricks) |
 | **TalentCorp HR Data Warehouse** | Data warehouse de RRHH: OLTP, modelo estrella, ETL con SCD Tipo 2, seguridad por filas y 15 KPIs | SQL Server · T-SQL · Docker | [Repo](https://github.com/HannaSalinas/talentcorp-hr-data-warehouse) |
+| **Riesgo de deserción (HMM)** | Modelo oculto de Markov que estima el compromiso semanal de estudiantes virtuales, con Forward, Viterbi y Baum-Welch propios | Python · NumPy · SciPy · pandas | [Repo](https://github.com/HannaSalinas/hmm-desercion-virtual) |
 | **Sistema académico en MongoDB** | Validación con JSON Schema, CRUD, transacciones multi-documento y reportes con agregaciones | MongoDB · mongosh | [Repo](https://github.com/HannaSalinas/mongodb-academic-system) |
 | **LocalRent** | Gestión de arriendos en consola con POO, Singleton, Factory, Streams y pruebas automatizadas | Java · JUnit 5 · Maven | [Repo](https://github.com/HannaSalinas/localrent-java) |
 | **Análisis multivariado** | Análisis exploratorio, correlaciones y PCA sobre datos de miembros de gimnasio | Python · pandas · scikit-learn | [Repo](https://github.com/HannaSalinas/multivariate-analysis-gym-members) |
@@ -53,7 +55,9 @@ Contribuciones fusionadas en [libredb/libredb-studio](https://github.com/libredb
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
