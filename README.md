@@ -13,7 +13,7 @@
 
 Construyo pipelines de datos y el backend que los sostiene, y también disfruto el frontend con React.
 
-Trabajo como freelance en Fiverr desde 2024 y estudio Ingeniería de Software y Datos en IU Digital (5.º semestre). Estoy en Medellín, Colombia, y disponible para trabajo remoto.
+Trabajo como freelance en Fiverr desde 2024 y estudio Ingeniería de Software y Datos en IU Digital (6.º semestre). Estoy en Medellín, Colombia, y disponible para trabajo remoto.
 
 ---
 
@@ -26,6 +26,7 @@ Trabajo como freelance en Fiverr desde 2024 y estudio Ingeniería de Software y 
 | **Wanderbricks Lakehouse** | Arquitectura medallón (bronce, plata, oro) con gobierno en Unity Catalog, Jobs y optimización de joins | Databricks · PySpark · Delta Lake | [Repo](https://github.com/HannaSalinas/wanderbricks-lakehouse-databricks) |
 | **TalentCorp HR Data Warehouse** | Data warehouse de RRHH: OLTP, modelo estrella, ETL con SCD Tipo 2, seguridad por filas y 15 KPIs | SQL Server · T-SQL · Docker | [Repo](https://github.com/HannaSalinas/talentcorp-hr-data-warehouse) |
 | **Riesgo de deserción (HMM)** | Modelo oculto de Markov que estima el compromiso semanal de estudiantes virtuales, con Forward, Viterbi y Baum-Welch propios | Python · NumPy · SciPy · pandas | [Repo](https://github.com/HannaSalinas/hmm-desercion-virtual) |
+| **Cajeros de un parqueadero** | Simulación de colas con eliminación del estado transitorio y validación teórica: con fila única, los mismos 3 cajeros bastan; en hora pico hacen falta 5 | Python · NumPy · SciPy · pandas | [Repo](https://github.com/HannaSalinas/parqueadero-estado-estable) |
 | **Sistema académico en MongoDB** | Validación con JSON Schema, CRUD, transacciones multi-documento y reportes con agregaciones | MongoDB · mongosh | [Repo](https://github.com/HannaSalinas/mongodb-academic-system) |
 | **LocalRent** | Gestión de arriendos en consola con POO, Singleton, Factory, Streams y pruebas automatizadas | Java · JUnit 5 · Maven | [Repo](https://github.com/HannaSalinas/localrent-java) |
 | **Análisis multivariado** | Análisis exploratorio, correlaciones y PCA sobre datos de miembros de gimnasio | Python · pandas · scikit-learn | [Repo](https://github.com/HannaSalinas/multivariate-analysis-gym-members) |
